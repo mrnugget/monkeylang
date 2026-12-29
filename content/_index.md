@@ -743,4 +743,8 @@ A Lua implementation of Monkey, featuring many extensions to the language.
 A Rust implementation of the Monkey Programming Language with mutable variables.
 {{< /monkey-implementation >}}
 
+{{< monkey-implementation "lennartbreede" "monkey-interpreter-rs" "Rust">}}
+A tree-walking interpreter for the Monkey language in idiomatic Rust, following Thorsten Ball's Writing an Interpreter in Go.
+{{< /monkey-implementation >}}
+
 </ul>
